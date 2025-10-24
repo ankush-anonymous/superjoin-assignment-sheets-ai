@@ -1,0 +1,9 @@
+semantic:
+  similarity_threshold: 0.55
+  top_k: 10
+
+parsers:
+  gsheet_service_account_path: credentials/service_account.json
+
+logging:
+  config_file: config/logging.yaml

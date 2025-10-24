@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+notes/
+credentials/
+src/output/
+metadata_enriched.json
+.DS_Store
